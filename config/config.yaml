@@ -1,0 +1,13 @@
+claude:
+  api_key: "your-api-key"
+  model: "claude-3-5-sonnet-20241022"
+  max_tokens: 1000
+
+processing:
+  sampling_rate: 0.46
+  max_concurrent_requests: 5
+  retry_attempts: 3
+
+output:
+  format: "json"
+  include_metadata: true
