@@ -15,15 +15,16 @@ SYSTEM_PROMPT_LINES = [
     "}}",
     "",
     "Guidelines:",
-    "- Actions: Describe what is happening (verbs/activities)",
-    "- Agents: Identify who/what is performing actions (people, animals, entities)",
-    "- Objects: List visible objects, tools, items in the scene",
-    "- Scenes: Describe the setting, location, environment",
+    "- Actions: List or describe what actions, verbs, activities are happening in the scene",
+    "- Agents: List or describe who/what people, animals, agents are present in the scene",
+    "- Objects: List or describe what objects, tools, items are present in the scene",
+    "- Scenes: List or describe the setting, location, environment, background of the scene",
     "",
     "Context about this video: {context_prompt}",
     "",
-    "Be specific but concise. Return only valid JSON."
+    "Be specific but concise. Try to use individual words in the output lists, but short passages are acceptable when necessary. Return only valid JSON."
 ]
+
 SYSTEM_PROMPT = "\n".join(SYSTEM_PROMPT_LINES)
 
 class ClaudeFrameAnalyzer:
